@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OfferPlay - Discover Amazing Apps & Games</title>
+    <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <link rel="shortcut icon" href="images/Symbol.png" type="image/x-icon">
+
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="/index.html">OfferPlay</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="apps.html">Apps</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <span class="sun-icon"><i class="fa-solid fa-sun"></i> Light Mode</span>
+                <span class="moon-icon"><i class="fa-solid fa-moon"></i> Dark Mode</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h2 class="hero-title">Discover Amazing Apps & Games</h2>
+            <p class="hero-subtitle">Explore the best applications and games for your devices</p>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search for apps and games..."
+                >
+                <span class="search-icon">🔍</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Latest Apps Section -->
+            <section class="apps-section">
+                <div class="section-header">
+                    <h3>Latest Apps & Games</h3>
+                    <p class="section-subtitle">Discover the newest additions to our store</p>
+                </div>
+                
+                <div id="appsGrid" class="apps-grid">
+                    <!-- Apps will be dynamically loaded here -->
+                </div>
+
+                <div id="noResults" class="no-results" style="display: none;">
+                    <p>No apps or games found matching your search.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 OfferPlay. All rights reserved.</p>
+            <p>Built With OfferPlay Coders.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
